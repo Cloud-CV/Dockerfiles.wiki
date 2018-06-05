@@ -28,3 +28,5 @@ For the docker hub we will have this directory structure as a tag which will be 
 All these prefixes will be truncated, so we can provide more option to the user in the future.
 
 _For eg._ ub14.04-py3.5-cu8.0
+
+All this will be done mostly on the lines of https://hub.docker.com/r/nvidia/cuda/
